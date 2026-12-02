@@ -20,3 +20,4 @@ appV*.py
 *_backup.py
 models/test_predictions.csv
 models/*.joblib
+src/check_environment
